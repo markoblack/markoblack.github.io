@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["CPCTUC2UNP.com.markoperic.Task-Manager"],
+        "components": [
+          { "/": "/box/*" }
+        ]
+      }
+    ]
+  }
+}
